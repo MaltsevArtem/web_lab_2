@@ -32,7 +32,7 @@
     color: gray;
 }
 
-/* ВАЖНО — выравнивание кнопки вниз */
+/* пїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ */
 .card button {
     margin-top: auto;
     margin-top: 15px;
@@ -53,7 +53,7 @@
         color: white;
     }
 
-/* АДАПТИВ */
+/* пїЅпїЅпїЅпїЅпїЅпїЅпїЅ */
 
 @media (max-width: 800px) {
     .menu-grid {
@@ -86,5 +86,66 @@
 
     section h2 {
         text-align: center;
+    }
+}
+
+.order-form {
+    margin-top: 50px;
+}
+
+.form-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.form-block {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-block label {
+    margin-top: 10px;
+}
+
+.form-block input,
+.form-block select,
+.form-block textarea {
+    margin-top: 5px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+textarea {
+    min-height: 80px;
+}
+
+.checkbox,
+.radio {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+button[type="reset"] {
+    background: #ccc;
+}
+
+button[type="submit"] {
+    background: tomato;
+    color: white;
+}
+
+@media (max-width: 800px) {
+    .form-container {
+        grid-template-columns: 1fr;
     }
 }
